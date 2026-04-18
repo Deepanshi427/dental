@@ -1,0 +1,28 @@
+.env
+package-lock.json
+package.json
+node_modules/
+dist/
+build/
+coverage/
+logs/
+*.log
+*.tmp
+.DS_Store
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore OS-specific files
+Thumbs.db
+Desktop.ini
+# Ignore IDE-specific files
+*.iml
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.vscode/
+# Ignore test coverage reports
+coverage/

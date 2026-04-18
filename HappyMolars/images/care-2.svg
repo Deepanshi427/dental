@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fbff" />
+      <stop offset="1" stop-color="#eef4ff" />
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6" />
+      <stop offset="1" stop-color="#0ea5b7" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" rx="26" fill="url(#g)" />
+  <g opacity=".18">
+    <circle cx="160" cy="480" r="120" fill="#22c55e" />
+    <circle cx="760" cy="480" r="110" fill="#0ea5b7" />
+  </g>
+  <g transform="translate(170 140)">
+    <rect x="0" y="0" width="560" height="340" rx="26" fill="#ffffff" opacity=".92" />
+    <g transform="translate(120 46)">
+      <path
+        d="M160 20c-52 0-90 38-90 90v58c0 65 28 112 52 170 16 38 18 90 118 90s102-52 118-90c24-58 52-105 52-170v-58c0-52-38-90-90-90-32 0-56 14-80 38-24-24-48-38-80-38Z"
+        fill="url(#a)"
+        opacity=".92"
+      />
+      <path
+        d="M158 128c56 0 86 34 96 68 3 10-5 20-15 20H77c-10 0-18-10-15-20 10-34 40-68 96-68Z"
+        fill="#ffffff"
+        opacity=".92"
+      />
+      <path d="M196 52c8 0 14 6 14 14v22h-28V66c0-8 6-14 14-14Z" fill="#ffffff" opacity=".9" />
+    </g>
+    <text
+      x="32"
+      y="302"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial"
+      font-size="22"
+      font-weight="700"
+      fill="#0b1220"
+    >
+      Whitening
+    </text>
+    <text
+      x="32"
+      y="334"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial"
+      font-size="16"
+      fill="#334155"
+    >
+      Brighten your smile
+    </text>
+  </g>
+</svg>

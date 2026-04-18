@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6fbff" />
+      <stop offset="0.55" stop-color="#eef4ff" />
+      <stop offset="1" stop-color="#f7fbff" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5b7" />
+      <stop offset="1" stop-color="#3b82f6" />
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0b1220" flood-opacity=".16" />
+    </filter>
+  </defs>
+
+  <rect width="1400" height="820" rx="26" fill="url(#bg)" />
+
+  <g opacity=".18">
+    <circle cx="220" cy="170" r="120" fill="#0ea5b7" />
+    <circle cx="1230" cy="180" r="140" fill="#3b82f6" />
+    <circle cx="1120" cy="690" r="170" fill="#22c55e" />
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="140" y="130" width="1120" height="560" rx="28" fill="#ffffff" opacity=".86" />
+  </g>
+
+  <g transform="translate(260 220)">
+    <rect x="0" y="0" width="420" height="380" rx="26" fill="url(#accent)" opacity=".12" />
+    <rect x="20" y="20" width="380" height="340" rx="22" fill="#ffffff" opacity=".85" />
+    <g transform="translate(86 50)">
+      <path
+        d="M124 16c-44 0-76 32-76 76v62c0 56 24 96 45 146 14 33 16 78 107 78s93-45 107-78c21-50 45-90 45-146V92c0-44-32-76-76-76-28 0-50 14-76 40-26-26-48-40-76-40Z"
+        fill="url(#accent)"
+      />
+      <path
+        d="M124 48c-24 0-44 16-62 40a18 18 0 0 1-30-5c-3-10-3-20-3-31 0-24 16-44 44-44 23 0 43 11 69 38 26-27 46-38 69-38 28 0 44 20 44 44 0 11 0 21-3 31a18 18 0 0 1-30 5c-18-24-38-40-62-40-18 0-33 9-53 28a18 18 0 0 1-25 0c-20-19-35-28-53-28Z"
+        fill="#ffffff"
+        opacity=".9"
+      />
+      <path
+        d="M124 106c-12 0-22 8-32 21a12 12 0 0 1-20-4c-2-7-2-14-2-21 0-16 10-30 30-30 16 0 30 8 48 26 18-18 32-26 48-26 20 0 30 14 30 30 0 7 0 14-2 21a12 12 0 0 1-20 4c-10-13-20-21-32-21-10 0-20 5-33 17a12 12 0 0 1-16 0c-13-12-23-17-33-17Z"
+        fill="url(#accent)"
+        opacity=".18"
+      />
+    </g>
+  </g>
+
+  <g transform="translate(740 240)">
+    <text
+      x="0"
+      y="0"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial"
+      font-size="56"
+      font-weight="800"
+      fill="#0b1220"
+    >
+      HappyMolars
+    </text>
+    <text
+      x="0"
+      y="64"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial"
+      font-size="22"
+      fill="#334155"
+    >
+      Modern dental care with a gentle touch.
+    </text>
+
+    <g transform="translate(0 120)" fill="none" stroke="#0ea5b7" stroke-width="10" stroke-linecap="round">
+      <path d="M0 0h520" opacity=".25" />
+      <path d="M0 0h240" />
+    </g>
+
+    <g
+      transform="translate(0 170)"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial"
+      font-size="18"
+      fill="#334155"
+    >
+      <text x="0" y="0">• Cleaning &amp; Polishing</text>
+      <text x="0" y="36">• Whitening &amp; Smile Design</text>
+      <text x="0" y="72">• Braces &amp; Aligners</text>
+      <text x="0" y="108">• Implants &amp; Restorations</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HappyMolars • Dental Clinic</title>
+    <meta name="description" content="HappyMolars is a friendly dental clinic website demo (React CDN + Supabase form entry)." />
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%230ea5b7' d='M22 6c-6 0-10 4-10 10v10c0 7 3 12 6 19 2 5 2 13 14 13s12-8 14-13c3-7 6-12 6-19V16c0-6-4-10-10-10-4 0-7 2-10 5-3-3-6-5-10-5Zm0 4c3 0 6 2 9 6a2 2 0 0 0 3 0c3-4 6-6 9-6 4 0 6 2 6 6v10c0 6-3 11-5 16-2 5-3 12-10 12-6 0-7-7-8-11-1-4-3-4-4 0-1 4-2 11-8 11-7 0-8-7-10-12-2-5-5-10-5-16V16c0-4 2-6 6-6Z'/%3E%3C/svg%3E"
+    />
+  </head>
+
+ 
+  
+  <body>
+    <div class="bg" aria-hidden="true"></div>
+    <div id="root">
+      <div id="boot" style="min-height: 100vh; display: grid; place-items: center; padding: 28px;">
+        <div class="card" style="grid-column: auto; max-width: 680px; width: 100%;">
+          <h3 style="margin: 0 0 8px;">HappyMolars</h3>
+          <p style="margin: 0;">Loading…</p>
+          <p class="notice" style="margin: 10px 0 0;">
+            If this stays stuck, check your connection (CDN scripts) and make sure you opened the site via a local server (not
+            <code>file://</code>).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Supabase REST config -->
+    <!-- 1) Hosted deployments: edit config.public.js (committed) -->
+    <script src="./config.public.js" onerror="console.warn('[HappyMolars] Missing config.public.js (set Supabase keys for deployment).')"></script>
+    <!-- 2) Fallback defaults (keep empty unless set by config.public.js) -->
+    <script>
+      window.HAPPYMOLARS_SUPABASE_URL = window.HAPPYMOLARS_SUPABASE_URL || "";
+      window.HAPPYMOLARS_SUPABASE_ANON_KEY = window.HAPPYMOLARS_SUPABASE_ANON_KEY || "";
+    </script>
+    <!-- 3) Optional local-only overrides (gitignored): config.local.js -->
+    <script src="./config.local.js" onerror="console.info('[HappyMolars] config.local.js not found (normal on deployed sites).')"></script>
+
+    <!-- React (no build step) -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js" crossorigin></script>
+
+    <script>
+      (function () {
+        const root = document.getElementById("root");
+        const boot = document.getElementById("boot");
+        if (!root || !boot) return;
+
+        function showHelp(title, message) {
+          root.innerHTML =
+            '<div style="min-height: 100vh; display: grid; place-items: center; padding: 28px;">' +
+            '<div class="card" style="grid-column:auto; max-width: 760px; width: 100%;">' +
+            "<h3 style=\"margin:0 0 8px;\">" +
+            title +
+            "</h3>" +
+            '<p class="notice" style="margin:0;">' +
+            message +
+            "</p>" +
+            "</div></div>";
+        }
+
+        window.addEventListener("error", (e) => {
+          const msg = e && e.message ? e.message : "Unknown error";
+          showHelp("Page error", `JavaScript error: <code>${String(msg)}</code>. Open DevTools Console for details.`);
+        });
+
+        window.addEventListener("unhandledrejection", (e) => {
+          const msg =
+            e && e.reason && e.reason.message ? e.reason.message : e && e.reason ? String(e.reason) : "Unknown error";
+          showHelp("Page error", `Unhandled promise rejection: <code>${String(msg)}</code>. Open DevTools Console for details.`);
+        });
+
+        // If React/Babel/CDN didn't load, the app never mounts and the page looks blank.
+        setTimeout(() => {
+          if (!document.getElementById("boot")) return; // app mounted
+          if (!window.React || !window.ReactDOM || !window.Babel) {
+            showHelp(
+              "CDN scripts not loaded",
+              "React/Babel failed to load from <code>unpkg.com</code>. Check your internet / firewall / adblock, then refresh."
+            );
+            return;
+          }
+          // Common issue: opening from file:// prevents Babel from fetching ./app.jsx.
+          showHelp(
+            "App did not start",
+            "If you opened this via <code>file://</code>, start a local server instead: <code>python -m http.server 5173</code> (or run <code>./start.ps1</code>), then open <code>http://localhost:5173/</code>."
+          );
+        }, 2200);
+      })();
+    </script>
+
+    <script type="text/babel" data-presets="react" src="./app.jsx"></script>
+
+     <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="http://localhost:3003/chat-widget.js"></script>
+  </body>
+</html>

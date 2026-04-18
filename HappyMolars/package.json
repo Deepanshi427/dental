@@ -1,0 +1,10 @@
+{
+  "name": "happymolars",
+  "version": "1.0.0",
+  "description": "HappyMolars Dental Clinic Demo Website",
+  "scripts": {
+    "dev": "npx http-server . -p 5173 -c-1"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4ff" />
+      <stop offset="1" stop-color="#e6fbff" />
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e" />
+      <stop offset="1" stop-color="#0ea5b7" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" rx="26" fill="url(#g)" />
+  <g opacity=".18">
+    <circle cx="240" cy="140" r="110" fill="#3b82f6" />
+    <circle cx="720" cy="160" r="90" fill="#0ea5b7" />
+  </g>
+  <g transform="translate(200 140)">
+    <rect x="0" y="0" width="500" height="340" rx="26" fill="#ffffff" opacity=".92" />
+    <g transform="translate(90 60)" fill="none" stroke="url(#a)" stroke-width="18" stroke-linecap="round">
+      <path d="M60 178c40-64 90-96 150-96s110 32 150 96" />
+      <path d="M85 178c30-44 68-66 125-66s95 22 125 66" opacity=".7" />
+      <path d="M110 178c20-26 46-40 100-40s80 14 100 40" opacity=".45" />
+    </g>
+    <text
+      x="32"
+      y="302"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial"
+      font-size="22"
+      font-weight="700"
+      fill="#0b1220"
+    >
+      Aligners
+    </text>
+    <text
+      x="32"
+      y="334"
+      font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial"
+      font-size="16"
+      fill="#334155"
+    >
+      Straighten comfortably
+    </text>
+  </g>
+</svg>
